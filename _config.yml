@@ -1,0 +1,10 @@
+title: Bite Bend
+description: Every food cart in Bend, Oregon.
+markdown: kramdown
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - README.md

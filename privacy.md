@@ -5,7 +5,7 @@ permalink: /privacy
 
 # Bite Bend Privacy Policy
 
-**Effective December 29, 2026**
+**Effective December 30, 2026**
 
 Bite Bend is an app that helps you find food carts in Bend, Oregon. It's made by Charlie Keating LLC ("Bite Bend," "we," "us"). This policy explains what information the app collects, how it's used, and the choices you have.
 
@@ -30,9 +30,16 @@ Bite Bend is an app that helps you find food carts in Bend, Oregon. It's made by
 - **Reviews you write**: your star rating, your text, the cart, and when you wrote or edited it. Once approved, your review and your short name ("Sam R.") are **public**: anyone using Bite Bend can see them.
 - **Reports**: if you report a review, we keep which review you reported, your reason, and your account identifier, so we can look into it and prevent abuse.
 
+### If you manage a cart (cart owners)
+- **Which cart you manage.** When you use an owner code, we link your account to that cart, along with a short note we made when creating the code (for example, the owner's first name).
+- **Your changes.** Hours, menus, prices, descriptions, contact details, links and notices you enter are **public** in the app. We keep a history of every change (what changed, the before and after, when, and which account made it) so we can check changes and undo mistakes.
+- **Photos you send.** Before a photo leaves your phone, the app makes it smaller and **removes hidden details such as its location, camera and date**. Photos are stored with our database provider and aren't shown in the app until we approve them. Approved photos are public.
+- **Wrong codes.** If an owner code is typed incorrectly, we record the attempt and your account identifier for a short time, to stop people guessing codes.
+
 ## How we use information
 - To provide the app: show carts, save your favorites, sign you in, and show reviews.
 - To review and moderate reviews and reports, and keep Bite Bend safe and respectful.
+- To let cart owners update their carts, check their changes and photos, and undo mistakes.
 - To send account emails, such as sign-up codes and password resets.
 - To send Bite Bend news, **only if you turn it on**. You can turn it off anytime on the Profile tab.
 - To respond when you contact us.
@@ -41,7 +48,7 @@ Bite Bend is an app that helps you find food carts in Bend, Oregon. It's made by
 
 ## Who we share it with
 We use a few service providers to run Bite Bend. They handle information only to provide their service to us:
-- **Supabase**: our database and sign-in provider. It stores account, favorites and review information.
+- **Supabase**: our database and sign-in provider. It stores account, favorites, review and cart-owner information, and photos sent by cart owners.
 - **Resend**: sends our emails, such as sign-up codes.
 - **Apple**: provides Sign in with Apple, the App Store, Apple Maps (when you tap Directions) and our email inbox.
 
@@ -51,7 +58,7 @@ Bite Bend contains links to cart websites, online ordering pages and social medi
 
 ## Keeping and deleting your information
 - We keep account information for as long as your account exists.
-- **Delete your account anytime:** Bite Bend ▸ Profile ▸ Delete Account. This permanently deletes your account, name, email address, favorites, news preference and reviews. Reports you made stay, but without your account linked to them. Copies may remain in our providers' backups for a short time until they're replaced.
+- **Delete your account anytime:** Bite Bend ▸ Profile ▸ Delete Account. This permanently deletes your account, name, email address, favorites, news preference and reviews. Reports you made stay, but without your account linked to them. If you manage a cart, your owner access ends; the cart information and approved photos you provided stay in the cart's listing, and its change history stays without your account linked to it. Copies may remain in our providers' backups for a short time until they're replaced.
 - Information saved only on your phone (location permission, phone-only favorites, blocked reviewers) is removed when you delete the app.
 
 ## Your choices and rights

@@ -12,12 +12,12 @@
       :root { --ink: #f5f5f7; --muted: #a1a1a6; --bg: #111214; --card: #1c1e22; }
     }
     * { box-sizing: border-box; }
-    body { margin: 0; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: var(--bg); }
+    body { margin: 0; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: var(--bg); text-align: center; }
     header { background: linear-gradient(180deg, rgba(62,143,217,.35), rgba(62,143,217,0)); padding: 28px 20px 8px; }
     .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
-    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); font-weight: 700; font-size: 22px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); font-weight: 700; font-size: 22px; }
     .brand img { width: 44px; height: 44px; border-radius: 11px; }
-    nav { margin-top: 10px; display: flex; gap: 18px; flex-wrap: wrap; }
+    nav { margin-top: 10px; display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; }
     nav a { color: var(--sky); text-decoration: none; font-weight: 600; }
     main { padding: 8px 0 40px; }
     h1 { font-size: 32px; line-height: 1.2; margin: 24px 0 8px; }
@@ -32,6 +32,9 @@
     .button { display: inline-block; background: var(--sky); color: #fff; font-weight: 700; font-size: 19px; text-decoration: none; padding: 14px 28px; border-radius: 14px; box-shadow: 0 6px 18px rgba(62,143,217,.35); }
     .button:hover { filter: brightness(1.08); }
     .card { background: var(--card); border-radius: 16px; padding: 4px 20px; margin: 20px 0; }
+    /* Centered lists: keep each bullet or number next to its line. */
+    ul, ol { list-style-position: inside; padding-left: 0; }
+    li { margin: 4px 0; }
     footer { border-top: 1px solid rgba(128,128,128,.25); color: var(--muted); font-size: 14px; padding: 18px 0 40px; }
     footer a { color: var(--muted); }
   </style>

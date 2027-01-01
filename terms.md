@@ -5,7 +5,7 @@ permalink: /terms
 
 # Bite Bend Terms of Use
 
-**Effective December 30, 2026**
+**Effective December 31, 2026**
 
 Welcome to Bite Bend, an app for finding food carts in Bend, Oregon, made by Charlie Keating LLC ("Bite Bend," "we," "us"). By using Bite Bend, you agree to these terms and to our [Privacy Policy](https://bitebend.com/privacy). If you don't agree, please don't use the app.
 
@@ -43,7 +43,14 @@ If you own or run a food cart, we may give you a one-time **owner code** that le
 - **Keep your information accurate and lawful.** You're responsible for what you enter, including prices and any claims about ingredients or allergens. Changes appear in the app right away.
 - **Photos** must be yours or used with permission, and must follow the same rules as reviews (section 4). Please avoid people's faces and license plates. We check every photo before it appears.
 - **Your rights in your content.** You keep ownership of what you provide. You give Bite Bend a non-exclusive, royalty-free, worldwide license to display, reproduce, adapt (for example, resize or crop) and distribute your cart information and photos in the app and in Bite Bend's promotion. We may keep showing them after your owner access ends, until they're replaced.
-- **We may edit, undo or remove any change, and remove owner access, at any time.** Owner access doesn't let you change or remove reviews, or your cart's name, location or pod; email us for those.
+- **We may edit, undo or remove any change, and remove owner access, at any time.** Owner access doesn't let you change or remove reviews, or your cart's name, location or pod; email us for those. If we remove your owner access for a reason other than breaking these terms, we'll refund the unused part of any payment.
+
+**Owner Tools and payment.** Every cart is listed in Bite Bend for free. Updating your cart yourself ("Owner Tools") is a paid service for businesses:
+- **Price.** Your first month is free. After that, Owner Tools cost $20 per month or $150 per year, plus any taxes that apply. You pay Charlie Keating LLC directly through our payment processor, Stripe, not in the app or through Apple.
+- **Automatic renewal.** When you sign up, your plan renews automatically at the end of each month or year, and your card is charged until you cancel. If you sign up with a free trial, you won't be charged until the trial ends, and you'll get a reminder before it does.
+- **Cancelling.** You can cancel or switch plans anytime using the link we send you, or by emailing us. Cancelling stops future charges; Owner Tools keep working until the end of the period you've paid for. Payments aren't refundable, except where the law requires or at our discretion.
+- **When Owner Tools are off**, your cart stays listed and the information you provided stays in the app, but you can't make changes yourself. You can always email us corrections.
+- **Price changes.** We'll email you at least 30 days before a price change, and it will apply from your next renewal after that.
 
 ## 6. Things you may not do
 Don't misuse Bite Bend. For example, don't try to access other people's accounts or data, interfere with or overload the app or its services, scrape or copy its content in bulk, or use it for anything illegal.

@@ -5,7 +5,7 @@ permalink: /privacy
 
 # Bite Bend Privacy Policy
 
-**Effective December 30, 2026**
+**Effective December 31, 2026**
 
 Bite Bend is an app that helps you find food carts in Bend, Oregon. It's made by Charlie Keating LLC ("Bite Bend," "we," "us"). This policy explains what information the app collects, how it's used, and the choices you have.
 
@@ -35,11 +35,13 @@ Bite Bend is an app that helps you find food carts in Bend, Oregon. It's made by
 - **Your changes.** Hours, menus, prices, descriptions, contact details, links and notices you enter are **public** in the app. We keep a history of every change (what changed, the before and after, when, and which account made it) so we can check changes and undo mistakes.
 - **Photos you send.** Before a photo leaves your phone, the app makes it smaller and **removes hidden details such as its location, camera and date**. Photos are stored with our database provider and aren't shown in the app until we approve them. Approved photos are public.
 - **Wrong codes.** If an owner code is typed incorrectly, we record the attempt and your account identifier for a short time, to stop people guessing codes.
+- **Payments for Owner Tools.** Payments happen on Stripe's secure payment pages, not in the app. Stripe collects your card details directly; **we never see your full card number**. We receive your name, email address, billing ZIP or address, the cart name you enter, your plan, and your payment history. We also record the date your cart's Owner Tools are paid through, which the app shows you.
 
 ## How we use information
 - To provide the app: show carts, save your favorites, sign you in, and show reviews.
 - To review and moderate reviews and reports, and keep Bite Bend safe and respectful.
 - To let cart owners update their carts, check their changes and photos, and undo mistakes.
+- To bill cart owners for Owner Tools, send receipts and reminders, and keep the records that tax and accounting laws require.
 - To send account emails, such as sign-up codes and password resets.
 - To send Bite Bend news, **only if you turn it on**. You can turn it off anytime on the Profile tab.
 - To respond when you contact us.
@@ -50,6 +52,7 @@ Bite Bend is an app that helps you find food carts in Bend, Oregon. It's made by
 We use a few service providers to run Bite Bend. They handle information only to provide their service to us:
 - **Supabase**: our database and sign-in provider. It stores account, favorites, review and cart-owner information, and photos sent by cart owners.
 - **Resend**: sends our emails, such as sign-up codes.
+- **Stripe**: processes Owner Tools payments from cart owners, and sends their receipts and reminders. Stripe's own privacy policy also applies to the information you give it.
 - **Apple**: provides Sign in with Apple, the App Store, Apple Maps (when you tap Directions) and our email inbox.
 
 We may also share information if the law requires it, to protect people's safety, or as part of a sale or transfer of the Bite Bend business (in which case this policy would still apply to your information).
@@ -58,7 +61,7 @@ Bite Bend contains links to cart websites, online ordering pages and social medi
 
 ## Keeping and deleting your information
 - We keep account information for as long as your account exists.
-- **Delete your account anytime:** Bite Bend ▸ Profile ▸ Delete Account. This permanently deletes your account, name, email address, favorites, news preference and reviews. Reports you made stay, but without your account linked to them. If you manage a cart, your owner access ends; the cart information and approved photos you provided stay in the cart's listing, and its change history stays without your account linked to it. Copies may remain in our providers' backups for a short time until they're replaced.
+- **Delete your account anytime:** Bite Bend ▸ Profile ▸ Delete Account. This permanently deletes your account, name, email address, favorites, news preference and reviews. Reports you made stay, but without your account linked to them. If you manage a cart, your owner access ends; the cart information and approved photos you provided stay in the cart's listing, and its change history stays without your account linked to it. Payment records for Owner Tools are kept for as long as tax and accounting laws require. Copies may remain in our providers' backups for a short time until they're replaced.
 - Information saved only on your phone (location permission, phone-only favorites, blocked reviewers) is removed when you delete the app.
 
 ## Your choices and rights

@@ -3,7 +3,7 @@ title: Food carts in Bend, Oregon
 ---
 
 <div class="hero">
-  <img src="/assets/bitebend-icon.png" alt="The Bite Bend dinosaur visiting a food trailer in front of a snowy mountain">
+  <img src="/assets/bitebend-icon.png" alt="Bigfoot holding a burger and a drink in front of the Bite Bend food truck">
   <h1>Bite Bend</h1>
   <p>Every food cart in Bend, Oregon: what's open, what's on the menu, and how to get there.</p>
 </div>
@@ -19,7 +19,20 @@ title: Food carts in Bend, Oregon
 
 </div>
 
-Coming soon to the App Store for iPhone.
+<div class="get">
+  <a class="button" href="https://testflight.apple.com/join/S6jKZjhR">Get the app for iPhone</a>
+  <p>Free. Bite Bend is in early testing through Apple's <b>TestFlight</b> app, and coming soon to the App Store.</p>
+</div>
+
+<div class="card" markdown="1">
+
+**How to install**
+
+1. On your iPhone, tap **Get the app for iPhone** above.
+2. If asked, install Apple's free **TestFlight** app from the App Store, then come back and tap the button again.
+3. Tap **Accept**, then **Install**. Bite Bend appears on your home screen.
+
+</div>
 
 ## Questions, corrections or cart owner?
 Email us at [hello@bitebend.com](mailto:hello@bitebend.com). If you run a food cart and your

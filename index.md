@@ -20,6 +20,11 @@ title: Food carts in Bend, Oregon
 </div>
 
 <div class="get">
+  <a class="button" href="/carts/">Browse carts now</a>
+  <p>Works on any phone or computer, no app needed. Android friends welcome!</p>
+</div>
+
+<div class="get">
   <a class="button" href="https://testflight.apple.com/join/S6jKZjhR">Get the app for iPhone</a>
   <p>Free. Bite Bend is in early testing through Apple's <b>TestFlight</b> app, and coming soon to the App Store.</p>
 </div>

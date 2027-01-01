@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{{ page.title }} · Bite Bend</title>
+  <meta name="description" content="Every food cart in Bend, Oregon: what's open now, menus, prices, hours and directions.">
+  <meta name="theme-color" content="#154733">
+  <!-- Only load things from this site, the Bite Bend database and OpenStreetMap map tiles. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://tile.openstreetmap.org https://vuffiqzccmvqgpjhxjpm.supabase.co; connect-src https://vuffiqzccmvqgpjhxjpm.supabase.co; frame-src 'none'; object-src 'none'; base-uri 'self'">
+  <link rel="icon" href="/assets/bitebend-icon.png?v=5">
+  <link rel="stylesheet" href="/assets/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/assets/app/bitebend.css?v=1">
+</head>
+<body>
+  {{ content }}
+  <script src="/assets/leaflet/leaflet.js"></script>
+  <script src="/assets/app/bitebend.js?v=1"></script>
+</body>
+</html>

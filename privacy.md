@@ -5,11 +5,11 @@ permalink: /privacy
 
 # Bite Bend Privacy Policy
 
-**Effective December 31, 2026**
+**Effective January 1, 2027**
 
-Bite Bend is an app that helps you find food carts in Bend, Oregon. It's made by Charlie Keating LLC ("Bite Bend," "we," "us"). This policy explains what information the app collects, how it's used, and the choices you have.
+Bite Bend is an app that helps you find food carts in Bend, Oregon. It's made by Charlie Keating LLC ("Bite Bend," "we," "us"). This policy explains what information the app and the bitebend.com website collect, how it's used, and the choices you have.
 
-**The short version:** you can use Bite Bend without an account. We don't sell your information, show ads, or track you across other apps or websites. Your location stays on your phone.
+**The short version:** you can use Bite Bend without an account. We don't sell your information, show ads, or track you across other apps or websites. Your location stays on your phone or in your browser.
 
 ## Information we collect
 
@@ -17,6 +17,11 @@ Bite Bend is an app that helps you find food carts in Bend, Oregon. It's made by
 - **Your location.** If you allow it, the app uses your location to show carts near you and sort them by distance. **This happens only on your phone. Your location is never sent to us or anyone else.** You can turn it off anytime in iPhone Settings ▸ Bite Bend ▸ Location.
 - **Favorites and blocked reviewers.** Carts you heart, and reviewers you choose to block, are saved only on your phone.
 - When the app loads cart information and reviews, our database provider receives standard technical information that every internet request includes, such as your IP address. We don't use it to identify you.
+
+### If you use the website (bitebend.com)
+- You can browse carts, menus, hours and events on bitebend.com without an account. The website doesn't use cookies, advertising or analytics.
+- **Your location.** If you tap "Show what's near me" and allow it, your browser shares your location with the page to sort carts by distance and show you on the map. **This happens only in your browser. Your location is never sent to us or anyone else.**
+- To show cart information, the website loads it from our database provider, and the map pictures come from **OpenStreetMap**. Like any website, they receive standard technical information such as your IP address and browser type. We don't use it to identify you.
 
 ### If you create an account
 - **Your email address**, used to sign you in, send your sign-up and password-reset codes, and contact you about your account.
@@ -54,6 +59,9 @@ We use a few service providers to run Bite Bend. They handle information only to
 - **Resend**: sends our emails, such as sign-up codes.
 - **Stripe**: processes Owner Tools payments from cart owners, and sends their receipts and reminders. Stripe's own privacy policy also applies to the information you give it.
 - **Apple**: provides Sign in with Apple, the App Store, Apple Maps (when you tap Directions) and our email inbox.
+- **OpenStreetMap**: provides the map pictures on bitebend.com.
+- **GitHub**: hosts the bitebend.com website.
+- **Google Maps**: only if you tap "Directions (Google Maps)" on the website.
 
 We may also share information if the law requires it, to protect people's safety, or as part of a sale or transfer of the Bite Bend business (in which case this policy would still apply to your information).
 

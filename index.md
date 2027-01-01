@@ -34,8 +34,12 @@ title: Food carts in Bend, Oregon
 
 </div>
 
-## Questions, corrections or cart owner?
-Email us at [hello@bitebend.com](mailto:hello@bitebend.com). If you run a food cart and your
+## Run a food cart?
+Every cart is listed for free. See [how Bite Bend sends customers your way](/owners), how to
+claim your cart, and print Bite Bend cards for your window.
+
+## Questions or corrections?
+Email us at [hello@bitebend.com](mailto:hello@bitebend.com). If your cart's
 details look wrong, let us know and we'll fix them.
 
 ## Support Bite Bend

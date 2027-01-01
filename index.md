@@ -37,3 +37,8 @@ title: Food carts in Bend, Oregon
 ## Questions, corrections or cart owner?
 Email us at [hello@bitebend.com](mailto:hello@bitebend.com). If you run a food cart and your
 details look wrong, let us know and we'll fix them.
+
+## Support Bite Bend
+Bite Bend is a one-person project, made in Bend by a local who loves our food carts. If you
+enjoy it and want to help with future updates, you can
+[buy me a coffee ☕](https://buymeacoffee.com/bitebend). Completely optional, and always appreciated.

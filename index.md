@@ -3,7 +3,7 @@ title: Food carts in Bend, Oregon
 ---
 
 <div class="hero">
-  <img src="/assets/bitebend-icon.png?v=3" alt="Bigfoot holding a burger and a root beer float in front of the Bite Bend food truck">
+  <img src="/assets/bitebend-icon.png?v=4" alt="Bigfoot in sunglasses holding a burger and a root beer float in front of the sticker-covered Bite Bend food truck">
   <h1>Bite Bend</h1>
   <p>Every food cart in Bend, Oregon: what's open, what's on the menu, and how to get there.</p>
 </div>

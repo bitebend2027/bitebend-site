@@ -10,7 +10,8 @@
   --muted: #5f6368;
   --line: #e3e5e0;
   --link: #154733;
-  --tabbar: 64px;
+  --topbar: 50px;
+  --tabbar: 46px;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -30,7 +31,7 @@ body {
   background: var(--bg);
   color: var(--text);
   line-height: 1.45;
-  padding-bottom: calc(var(--tabbar) + env(safe-area-inset-bottom));
+  padding-bottom: env(safe-area-inset-bottom);
 }
 a { color: var(--link); }
 button { font: inherit; }
@@ -38,6 +39,7 @@ button { font: inherit; }
 
 /* Top bar */
 .topbar {
+  height: calc(var(--topbar) + env(safe-area-inset-top));
   position: sticky; top: 0; z-index: 1000;
   display: flex; align-items: center; justify-content: space-between; gap: 12px;
   padding: 10px 16px; padding-top: calc(10px + env(safe-area-inset-top));
@@ -49,7 +51,7 @@ button { font: inherit; }
 
 /* HANGRY! / Open Now pill */
 .filters {
-  position: sticky; top: calc(50px + env(safe-area-inset-top)); z-index: 999;
+  position: sticky; top: calc(var(--topbar) + var(--tabbar) + env(safe-area-inset-top)); z-index: 999;
   display: flex; justify-content: center; padding: 10px 12px;
   pointer-events: none;
 }
@@ -71,7 +73,7 @@ body[data-view="map"] .filters { position: fixed; left: 0; right: 0; }
 main { max-width: 760px; margin: 0 auto; }
 
 /* Map */
-#view-map { position: fixed; inset: 0; top: calc(50px + env(safe-area-inset-top)); bottom: calc(var(--tabbar) + env(safe-area-inset-bottom)); }
+#view-map { position: fixed; inset: 0; top: calc(var(--topbar) + var(--tabbar) + env(safe-area-inset-top)); }
 body[data-view="map"] main { max-width: none; }
 #map { position: absolute; inset: 0; }
 .map-notice {
@@ -180,19 +182,20 @@ body[data-view="map"] main { max-width: none; }
 .event-time { font-weight: 600; color: var(--link); }
 .event-place, .event-carts { color: var(--muted); font-size: .92rem; }
 
-/* Tab bar */
+/* Tabs along the top, just under the green bar */
 .tabbar {
-  position: fixed; left: 0; right: 0; bottom: 0; z-index: 1000;
-  display: flex; justify-content: space-around;
-  height: calc(var(--tabbar) + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom);
-  background: var(--card); border-top: 1px solid var(--line);
+  position: sticky; top: calc(var(--topbar) + env(safe-area-inset-top)); z-index: 1000;
+  display: flex; justify-content: center;
+  height: var(--tabbar);
+  background: var(--card); border-bottom: 1px solid var(--line);
 }
 .tabbar a {
-  flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
-  text-decoration: none; color: var(--muted); font-size: .78rem; font-weight: 600;
+  flex: 1; max-width: 220px; display: flex; align-items: center; justify-content: center; gap: 6px;
+  text-decoration: none; color: var(--muted); font-size: 1rem; font-weight: 700;
+  border-bottom: 3px solid transparent;
 }
-.tabbar a span { font-size: 1.35rem; filter: grayscale(1); opacity: .7; }
-.tabbar a.active { color: var(--link); }
+.tabbar a span { font-size: 1.15rem; filter: grayscale(1); opacity: .7; }
+.tabbar a.active { color: var(--link); border-bottom-color: var(--yellow); }
 .tabbar a.active span { filter: none; opacity: 1; }
 
 /* HANGRY! food list */

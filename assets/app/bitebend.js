@@ -45,6 +45,15 @@
   };
   const NAME_ONLY_DISHES = new Set(["salads"]);
 
+  // Which page this is: "list" (/carts/), "cart" (/carts/<id>/) or "pod" (/pods/<pod>/).
+  const PAGE = document.querySelector("main").dataset.page || "list";
+  const PAGE_CART_ID = document.querySelector("main").dataset.cartId || "";
+
+  /** Each cart has its own page, e.g. /carts/basecamp-luckeys-woodsman/. */
+  const cartURL = (cart) => `/carts/${encodeURIComponent(cart.id)}/`;
+  /** Same as tools/build-pages.py, e.g. "River's Place" → "rivers-place". */
+  const podSlug = (name) => name.toLowerCase().replace(/'/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+
   // ---- State -------------------------------------------------------------
   const state = {
     carts: [],
@@ -234,7 +243,7 @@
       if (!byPod.has(cart.pod_name)) byPod.set(cart.pod_name, []);
       byPod.get(cart.pod_name).push(cart);
     }
-    let groups = [...byPod.entries()].map(([pod, list]) => ({ title: pod, carts: list }));
+    let groups = [...byPod.entries()].map(([pod, list]) => ({ title: pod, pod, carts: list }));
     if (!nearest) groups.sort((a, b) => a.title.localeCompare(b.title, undefined, { sensitivity: "base" }));
     if (notAtPod.length) groups.push({ title: "Other Carts & Trucks", carts: notAtPod });
     return groups;
@@ -270,6 +279,7 @@
 
   function showStatus(text, withRetry) {
     const box = $("status");
+    if (PAGE !== "list") return; // cart and pod pages already show their details
     box.replaceChildren();
     if (!text) { box.hidden = true; return; }
     box.hidden = false;
@@ -300,7 +310,9 @@
   function currentRoute() {
     const hash = decodeURIComponent(location.hash.replace(/^#/, ""));
     if (hash.startsWith("cart/")) return { name: "cart", id: hash.slice(5) };
-    if (hash === "list" || hash === "events") return { name: hash };
+    if (hash === "list" || hash === "events" || hash === "map") return { name: hash };
+    if (PAGE === "cart") return { name: "cart", id: PAGE_CART_ID };
+    if (PAGE === "pod") return { name: "pod" };
     return { name: "map" };
   }
 
@@ -308,7 +320,7 @@
 
   function render() {
     const route = currentRoute();
-    for (const name of ["map", "list", "events", "cart"]) $(`view-${name}`).hidden = name !== route.name;
+    for (const name of ["map", "list", "events", "cart", "pod"]) $(`view-${name}`).hidden = name !== route.name;
     $("filters").hidden = !(route.name === "map" || route.name === "list");
     document.body.dataset.view = route.name;
     document.querySelectorAll(".tabbar a").forEach((a) => {
@@ -383,7 +395,7 @@
 
   function cartRow(cart) {
     const meters = distanceTo(cart);
-    return el("a", { class: "row", href: `#cart/${encodeURIComponent(cart.id)}` },
+    return el("a", { class: "row", href: cartURL(cart) },
       placeholderTile(cart),
       el("div", { class: "row-text" },
         el("div", { class: "row-name" }, cart.name),
@@ -400,7 +412,7 @@
     if (carts.length === 0) { list.replaceChildren(emptyMessage()); return; }
     list.replaceChildren(...groupedByPod(carts).map((group) =>
       el("section", { class: "group" },
-        el("h2", { class: "group-title" }, group.title),
+        el("h2", { class: "group-title" }, group.pod ? el("a", { href: `/pods/${podSlug(group.pod)}/` }, group.title) : group.title),
         el("div", { class: "rows" }, group.carts.map(cartRow)))));
   }
 
@@ -445,7 +457,7 @@
         radius: 10, weight: 2, color: "#ffffff", fillColor: safeColor(cart.placeholder_color), fillOpacity: 1,
       });
       marker.bindTooltip(cart.name);
-      marker.bindPopup(() => el("a", { class: "popup", href: `#cart/${encodeURIComponent(cart.id)}` },
+      marker.bindPopup(() => el("a", { class: "popup", href: cartURL(cart) },
         placeholderTile(cart, "small"),
         el("span", {}, el("strong", {}, cart.name), el("br"), cart.cuisine || "", el("br"), openBadge(cart))));
       markerLayer.addLayer(marker);
@@ -501,10 +513,10 @@
     if (!cart) {
       box.replaceChildren(el("div", { class: "empty" },
         el("p", { class: "empty-title" }, "We couldn't find that cart"),
-        el("a", { class: "button", href: "#list" }, "See All Carts")));
+        el("a", { class: "button", href: "/carts/#list" }, "See All Carts")));
       return;
     }
-    document.title = `${cart.name} · Bite Bend`;
+    if (PAGE === "list") document.title = `${cart.name} · Bite Bend`;
 
     const photo = safeURL(cart.photo_url);
     const header = el("header", { class: "cart-header" },
@@ -513,10 +525,11 @@
         : el("div", { class: "cart-placeholder", style: { background: safeColor(cart.placeholder_color) }, "aria-hidden": "true" }, emojiFor(cart)),
       el("h1", {}, cart.name),
       el("p", { class: "cuisine" }, cart.cuisine || ""),
-      el("p", {}, openBadge(cart), cart.pod_name ? el("span", { class: "pod" }, ` at ${cart.pod_name}`) : null),
+      el("p", {}, openBadge(cart), cart.pod_name
+        ? el("span", { class: "pod" }, " at ", el("a", { href: `/pods/${podSlug(cart.pod_name)}/` }, cart.pod_name)) : null),
       cart.summary ? el("p", { class: "summary" }, cart.summary) : null);
 
-    const parts = [el("a", { class: "back", href: "#list" }, "‹ All carts"), header];
+    const parts = [el("a", { class: "back", href: "/carts/#list" }, "‹ All carts"), header];
 
     if (cart.notice && cart.notice_until && new Date(cart.notice_until) > new Date()) {
       parts.push(el("aside", { class: "notice" }, el("strong", {}, "From the owner"), el("p", {}, cart.notice)));
@@ -622,7 +635,7 @@
             event.location_name ? el("p", { class: "event-place" }, `📍 ${event.location_name}`) : null,
             event.details ? el("p", {}, event.details) : null,
             carts.length ? el("p", { class: "event-carts" }, carts.flatMap((c, i) =>
-              [i ? ", " : "", el("a", { href: `#cart/${encodeURIComponent(c.id)}` }, c.name)])) : null);
+              [i ? ", " : "", el("a", { href: cartURL(c) }, c.name)])) : null);
         })))));
   }
 
@@ -634,7 +647,7 @@
   $("picker").addEventListener("click", (e) => { if (e.target.hasAttribute("data-close")) closePicker(); });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("picker").hidden) closePicker(); });
   window.addEventListener("hashchange", () => {
-    if (!currentRoute().name.startsWith("cart")) document.title = "Find food carts in Bend · Bite Bend";
+    if (PAGE === "list" && currentRoute().name !== "cart") document.title = "Food carts in Bend, Oregon: map, menus & hours · Bite Bend";
     render();
   });
   // Keep "Open" badges right as the clock moves on.

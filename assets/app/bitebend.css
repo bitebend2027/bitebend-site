@@ -234,3 +234,12 @@ body[data-view="map"] main { max-width: none; }
 @media (min-width: 900px) {
   .page-title { margin-top: 20px; }
 }
+
+/* Pod pages and links in the list headings */
+.group-title a { color: inherit; text-decoration: none; }
+.group-title a:hover { text-decoration: underline; }
+#view-pod { padding: 8px 4px 24px; }
+#view-pod .back { margin-left: 12px; }
+#view-pod .page-title { margin-top: 0; }
+.pod-intro { margin: 0 16px 8px; color: var(--muted); }
+#view-pod .buttons { justify-content: flex-start; margin: 0 12px 12px; }

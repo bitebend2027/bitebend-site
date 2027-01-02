@@ -1,5 +1,6 @@
 ---
 title: Food carts in Bend, Oregon
+description: "Bite Bend lists every food cart in Bend, Oregon: what's open now, menus with prices, hours and directions. Free on iPhone and on the web."
 ---
 
 <div class="hero">
@@ -39,6 +40,9 @@ title: Food carts in Bend, Oregon
 
 </div>
 
+## Bend's food cart pods
+{% include pod-links.html %}
+
 ## Run a food cart?
 Every cart is listed for free. See [how Bite Bend sends customers your way](/owners), how to
 claim your cart, and print Bite Bend cards for your window.
@@ -51,3 +55,10 @@ details look wrong, let us know and we'll fix them.
 Bite Bend is a one-person project, made in Bend by a local who loves our food carts. If you
 enjoy it and want to help with future updates, you can
 [buy me a coffee ☕](https://buymeacoffee.com/bitebend). Completely optional, and always appreciated.
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","name":"Bite Bend","url":"https://bitebend.com/"},
+{"@type":"Organization","name":"Bite Bend","url":"https://bitebend.com/","logo":"https://bitebend.com/assets/bitebend-icon.png","email":"hello@bitebend.com"}
+]}
+</script>

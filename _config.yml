@@ -1,5 +1,8 @@
 title: Bite Bend
-description: Every food cart in Bend, Oregon.
+description: "Every food cart in Bend, Oregon: what's open now, menus, prices, hours and directions."
+url: "https://bitebend.com"
+plugins:
+  - jekyll-sitemap
 markdown: kramdown
 defaults:
   - scope:
@@ -8,3 +11,4 @@ defaults:
       layout: default
 exclude:
   - README.md
+  - tools

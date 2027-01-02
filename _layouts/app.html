@@ -4,17 +4,82 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{{ page.title }} · Bite Bend</title>
-  <meta name="description" content="Every food cart in Bend, Oregon: what's open now, menus, prices, hours and directions.">
+{% include seo.html %}
   <meta name="theme-color" content="#154733">
   <!-- Only load things from this site, the Bite Bend database and OpenStreetMap map tiles. -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://tile.openstreetmap.org https://vuffiqzccmvqgpjhxjpm.supabase.co; connect-src https://vuffiqzccmvqgpjhxjpm.supabase.co; frame-src 'none'; object-src 'none'; base-uri 'self'">
   <link rel="icon" href="/assets/bitebend-icon.png?v=5">
   <link rel="stylesheet" href="/assets/leaflet/leaflet.css">
-  <link rel="stylesheet" href="/assets/app/bitebend.css?v=2">
+  <link rel="stylesheet" href="/assets/app/bitebend.css?v=3">
 </head>
 <body>
-  {{ content }}
+{%- comment -%}
+  One page layout for the whole "Find Carts" part of the site.
+  page.view says which section starts visible and gets the page's own
+  content (written into the page so search engines can read it):
+    list: /carts/ (the A–Z list of every cart; the map shows first)
+    cart: one cart's page, /carts/<cart-id>/
+    pod:  one pod's page, /pods/<pod>/
+  The script then fills in live details (open now, notices) from the database.
+{%- endcomment %}
+<header class="topbar">
+  <a class="brand" href="/"><img src="/assets/bitebend-icon.png?v=5" alt=""> Bite Bend</a>
+  <a class="getapp" href="/">Get the iPhone app</a>
+</header>
+
+<!-- Tabs along the top: Map, List, Events. -->
+<nav class="tabbar" aria-label="Sections">
+  <a href="/carts/#map" data-tab="map"><span aria-hidden="true">🗺️</span>Map</a>
+  <a href="/carts/#list" data-tab="list"><span aria-hidden="true">📋</span>List</a>
+  <a href="/carts/#events" data-tab="events"><span aria-hidden="true">📅</span>Events</a>
+</nav>
+
+<!-- The yellow pill, like in the app: HANGRY! (pick a food) and Open Now. -->
+<div class="filters" id="filters" hidden>
+  <div class="pill">
+    <button type="button" id="hangry" aria-haspopup="dialog">HANGRY!</button>
+    <button type="button" id="opennow" aria-pressed="false">Open Now</button>
+  </div>
+</div>
+
+<main data-page="{{ page.view }}" data-cart-id="{{ page.cart_id }}">
+  <section id="view-map" class="view" hidden>
+    <div id="map" role="application" aria-label="Map of food carts"></div>
+    <div id="map-notice" class="map-notice" hidden></div>
+  </section>
+
+  <section id="view-list" class="view" hidden>
+    <h1 class="page-title">Food Carts in Bend</h1>
+    <div class="nearme-row"><button type="button" class="nearme" id="nearme">📍 Show what's near me</button></div>
+    <div id="list">{% if page.view == "list" %}{{ content }}{% endif %}</div>
+  </section>
+
+  <section id="view-events" class="view" hidden>
+    <h1 class="page-title">Events</h1>
+    <div id="events"></div>
+  </section>
+
+  <section id="view-cart" class="view"{% unless page.view == "cart" %} hidden{% endunless %}>
+    <div id="cart">{% if page.view == "cart" %}{{ content }}{% endif %}</div>
+  </section>
+
+  <section id="view-pod" class="view"{% unless page.view == "pod" %} hidden{% endunless %}>
+    {% if page.view == "pod" %}{{ content }}{% endif %}
+  </section>
+
+  <div id="status" class="status" role="status" hidden></div>
+</main>
+
+<!-- The HANGRY! food list. -->
+<div id="picker" class="picker" hidden>
+  <div class="picker-dim" data-close></div>
+  <div class="burst" aria-hidden="true"></div>
+  <div class="picker-card" role="dialog" aria-modal="true" aria-label="Choose a food">
+    <div id="picker-list"></div>
+  </div>
+</div>
+
   <script src="/assets/leaflet/leaflet.js"></script>
-  <script src="/assets/app/bitebend.js?v=1"></script>
+  <script src="/assets/app/bitebend.js?v=3"></script>
 </body>
 </html>
